@@ -98,7 +98,7 @@
       <div class="toggle-section-content hidden">
         <p>
           <b>Relevant Coursework:</b> Machine Learning, Neural Network Algorithms and Architectures,
-          Deep Reinforcement Learning, Advanced Database Management Systems, Knowledge Representation
+          Deep Learning, Advanced Database Management Systems, Knowledge Representation, MARL
         </p>
       </div>
     </div>
@@ -143,27 +143,25 @@
 </section>
 
       <section id="Experience">
-        <h2>Experience</h2>
+        <h2>Experience</h2>        
         <div class="card">
           <h3>Graduate Teaching Assistant</h3>
-          <span> University of Ottawa · Jan 2026 - Apr 2026 </span>
+          <span> University of Ottawa</span>
           <p>
             <strong>Course:</strong>
             CSI 2101 – Discrete Structures and Algorithms
+            <span> Jan 2026 - Apr 2026 </span>
           </p>
-          <ul>
-            <li>
-              Supporting undergraduate students in understanding discrete
-              mathematics and algorithmic concepts.
-            </li>
-            <li>
-              Assisting with tutorials, problem-solving sessions, and grading.
-            </li>
-            <li>
-              Clarifying topics such as logic, proofs, graphs, trees, and
-              algorithmic reasoning.
-            </li>
-          </ul>
+          <p>
+            <strong>Course:</strong>
+            CSI 4106 – Introduction to Artificial Intelligence
+            <span> Sep 2026 - Dec 2026 </span>
+          </p>
+          <p>
+            <strong>Course:</strong>
+            CSI 2101 – Discrete Structures and Algorithms
+            <span> Jan 2027 - Apr 2027 </span>
+          </p>      
         </div>
         <div class="card">
           <h3>Junior Engineer Trainee</h3>
@@ -361,6 +359,63 @@
         <h2>Projects</h2>
 
         <div class="card project-card">
+          <h3>Lexical vs. Semantic Approaches for Detecting Code-Understandability Comments in Software Reviews</h3>
+          <div class="experience-toggle">
+            <p class="summary" style="text-align: justify">
+              Compared TF-IDF and MPNet embeddings to identify code review comments
+              that suggest ways to make code easier to understand.
+            </p>
+            <button class="toggle-btn">Show Details ↓</button>
+            <div class="details hidden">
+              <section style="text-align: justify">
+                Trained logistic regression classifiers on 2,345 annotated comments
+                from the CODE-UP dataset. Compared the classifiers on a stratified
+                split and a split that held out entire software projects. MPNet
+                achieved higher recall on relevant comments, while TF-IDF
+                achieved higher precision. On held-out projects,
+                TF-IDF achieved a macro-F1 score of 0.784 compared with 0.735 for
+                MPNet. Neither method showed a statistically significant advantage.
+              </section>
+              <a
+                href="https://github.com/Vibrance1706/CSI5187"
+                target="_blank"
+                class="project-link"
+              >
+                View on GitHub →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <h3>Multi-Agent Battery Coordination in CityLearn</h3>
+          <div class="experience-toggle">
+            <p class="summary" style="text-align: justify">
+              Investigated whether sharing battery charge levels across six buildings
+              helped reinforcement learning agents reduce peak electricity demand.
+            </p>
+            <button class="toggle-btn">Show Details ↓</button>
+            <div class="details hidden">
+              <section style="text-align: justify">
+                Compared Multi-Agent Proximal Policy Optimization (MAPPO) controllers
+                with and without access to other buildings’ battery state of charge.
+                Used 92 days of hourly CityLearn data to test how message loss
+                affected coordination. Evaluated performance across five random seeds
+                and found no measurable improvement in district peak demand reduction
+                even when every message arrived.
+              </section>
+              <a
+                href="https://github.com/Vibrance1706/COMP5801-MARL"
+                target="_blank"
+                class="project-link"
+              >
+                View on GitHub →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card project-card">
           <h3>
             Adapting Ford–Fulkerson for Min-Cost Max-Flow and Multi-Commodity
             Flow
@@ -467,6 +522,7 @@ effectiveness of heuristic-based flow algorithms for scalable network optimizati
 
             </li>
             <li>IELTS Academic – Band 7.5 (C1)</li>
+            <li>IELTS General - Band 8.0 (C1)</li>
             <li>GRE – 317 / 340</li>
             <li>DELF B1 – Alliance Française</li>
           </ul>
